@@ -19,5 +19,6 @@ class Fibonachi {
             b = c;
 
         }
+        sc.close();
     }
 }
