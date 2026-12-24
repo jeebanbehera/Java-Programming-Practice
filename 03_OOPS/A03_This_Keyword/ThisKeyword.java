@@ -7,9 +7,9 @@ public class ThisKeyword {
 
 
     public ThisKeyword(String name, int age, int marks){
-        this.name = name; // this use to access the variable insight constructure 
-        this.age = age; // this use to access the variable insight constructure
-        this.marks = marks; // this use to access the variable insight constructure
+        this.name = name; // thiskeyword  access the immidiate basis variable insight constructure 
+        this.age = age; // thiskeyword  access the immidiate basis variable insight constructure 
+        this.marks = marks; // thiskeyword  access the immidiate basis variable insight constructure 
     }
 
 
