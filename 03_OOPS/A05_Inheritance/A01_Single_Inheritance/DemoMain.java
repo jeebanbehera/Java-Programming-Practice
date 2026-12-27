@@ -1,4 +1,4 @@
-package A05_Inheritance;
+package A05_Inheritance.A01_Single_Inheritance;
 
 public class DemoMain {
     public static void main(String[] args) {
