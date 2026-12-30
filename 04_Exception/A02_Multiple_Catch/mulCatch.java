@@ -33,5 +33,6 @@ public class mulCatch {
         catch(Exception e){
             System.out.println("Something went wrong");
         }
+        sc.close();
     }
 }
