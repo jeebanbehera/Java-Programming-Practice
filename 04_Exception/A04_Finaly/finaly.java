@@ -24,6 +24,7 @@ public class finaly {
         finally{
             System.out.println("Finally block code");
         }
+        sc.close();
     }
 
 }
