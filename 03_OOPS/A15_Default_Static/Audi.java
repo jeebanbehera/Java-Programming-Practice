@@ -8,4 +8,5 @@ public class Audi implements car {
     public void saftey(){
         System.out.println("5* Rating");
     }
+    
 }
