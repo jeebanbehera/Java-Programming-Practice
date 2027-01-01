@@ -6,8 +6,6 @@ public class demoMain {
         // Upcasting: Parent reference holds Child object
         parent p1 = new child();
 
-
-        // Calls the overridden child method
         p1.details();
         
     }
