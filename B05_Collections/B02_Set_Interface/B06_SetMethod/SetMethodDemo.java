@@ -4,7 +4,7 @@ import java.util.HashSet;
 public class SetMethodDemo {
     public static void main(String[] args) {
         // Creating a HashSet to store Integer values
-        HashSet<Integer> numbers = new HashSet();
+        HashSet<Integer> numbers = new HashSet<>();
 
         // add() - Adds elements to the HashSet
         numbers.add(10);
